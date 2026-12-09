@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "onlinenet-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.onlinenet-dns.access.apiToken",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

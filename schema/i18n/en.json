@@ -1,0 +1,6 @@
+{
+  "plugin.onlinenet-dns.name": "Online.net",
+  "plugin.onlinenet-dns.description": "ACME DNS-01 via Online.net.",
+  "plugin.onlinenet-dns.access.apiToken": "API token",
+  "plugin.onlinenet-dns.config.httpTimeout": "API request timeout in seconds"
+}

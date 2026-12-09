@@ -1,0 +1,6 @@
+{
+  "plugin.onlinenet-dns.name": "Online.net",
+  "plugin.onlinenet-dns.description": "通过 Online.net 完成 ACME DNS-01 验证。",
+  "plugin.onlinenet-dns.access.apiToken": "API 令牌",
+  "plugin.onlinenet-dns.config.httpTimeout": "HTTP 超时"
+}
